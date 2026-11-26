@@ -28,7 +28,7 @@ body {
   z-index: -1; /* Уходит на задний план */
   
   /* Путь к картинке. Если .png, поменяйте расширение */
-  background-image: url('./images/winter-bg.jpg');
+  background-image: url('/kids-letters/images/winter-bg.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
