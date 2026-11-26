@@ -486,7 +486,8 @@ h2.prompt {
   height: auto;
   margin-bottom: 20px;
   animation: bounce 2s infinite ease-in-out;
-  mix-blend-mode: multiply;
+  /* Убрали размытие, добавили четкую тень */
+  filter: drop-shadow(0px 8px 12px rgba(0, 0, 0, 0.15));
 }
 
 .intro-owl-img {
@@ -495,7 +496,7 @@ h2.prompt {
   margin-bottom: 10px;
   position: relative;
   z-index: 2;
-  mix-blend-mode: multiply;
+  filter: drop-shadow(0px 6px 10px rgba(0, 0, 0, 0.15));
 }
 
 .owl-corner-img {
@@ -504,9 +505,9 @@ h2.prompt {
   right: 20px;
   width: 70px;
   height: auto;
-  opacity: 0.9;
+  opacity: 0.95; /* Чуть плотнее */
   pointer-events: none;
-  mix-blend-mode: multiply;
+  filter: drop-shadow(0px 3px 6px rgba(0, 0, 0, 0.1));
 }
 
 /* --- ПАРЯЩИЕ СНЕЖИНКИ --- */
